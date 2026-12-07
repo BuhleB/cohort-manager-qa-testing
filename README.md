@@ -1,25 +1,27 @@
-<<<<<<< HEAD
-﻿# E-2-E Testing Project: Candidate Tracker LMS
 
-End-to-end QA project for https://candidatetracker.runasp.net/ using Playwright (TypeScript).
+# E-2-E Testing Project: Cohort Manager
 
-## Setup
-1. `npm install`
-2. `npx playwright install chromium`
-3. Copy `.env.example` to `.env` and fill in values (never commit `.env`).
+A risk-based end-to-end QA project for a role-based learning tracker, covering the testing lifecycle from requirements analysis and test planning through manual testing and Playwright automation.
 
-## Structure
-- `docs/`: requirements, test plan, scenarios, cases, defects, evidence index
-- `tests/specs/`: automated specs, named by requirement ID
-- `tests/pages/`: page objects
-- `test-data/`: synthetic data only
+**Automation:** Playwright (TypeScript)
 
-## Rules
-- Synthetic data only: no real learner data, secrets or password hashes in evidence.
-- Every result is recorded with its build identifier and environment.
-=======
-A risk-based test cycle for a role-based learning tracker: from requirements review and test planning through manual testing to Playwright automation, with every requirement traced to evidence.
+## Project Context
 
-Project context
 The application tracks candidates through a programme, with role-based access for candidates, mentors and administrators.
->>>>>>> bc682423fa4fcb551f779290f20ed8b2aa87a5e6
+
+## Testing Approach
+
+This project covers the QA lifecycle, including:
+
+- Requirements analysis and review
+- Risk-based test planning
+- Test scenario and test case design
+- Manual and exploratory testing
+- Defect identification and reporting
+- End-to-end test automation using Playwright
+
+## Testing Rules
+
+- Use synthetic data only. Never include real learner data, secrets or password hashes in test evidence.
+- Record every test result with its build identifier and environment.
+- Maintain traceability between requirements, test cases, execution results and defects.
